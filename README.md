@@ -1,2 +1,2 @@
-# tactical-radar-london
-London GTA 6 / Leonida tactical radar HUD map
+# Tactical Radar London
+Leonida-inspired tactical map HUD. Interactive markers across London and the Slough corridor.
