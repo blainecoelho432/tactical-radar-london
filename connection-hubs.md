@@ -89,3 +89,47 @@ Map references and business categories were checked against Google Maps search r
 ---
 
 The five added business listings, categories, and map coordinates were checked against Google Maps results on December 14, 2026: Windrush Car Storage London, Romance of Rust, G P Auto Design, MSO Marine, and CCW London. Search listings identify Windrush as vehicle storage/concierge, Romance of Rust as classic-car repair and restoration based on its listing and reviews, G P Auto Design as an auto body shop, MSO Marine as boatbuilders/repair/marine engineers, and CCW London as an auto restoration service. Access and services may change; confirm directly. The mission rewards are fictional flavor, not guaranteed offers.
+
+## THE MAT ROOM: CHECK YOUR EGO AT THE DOOR
+**Character tag:** STRAND // DISCIPLINE & TRUST SCOUT
+**Location:** Roger Gracie Brazilian Jiu Jitsu Academy HQ, Ground Floor, Glen House, 22-24 Glenthorne Rd, London W6 0NG
+**Coordinates:** 51.4946404, -0.2267265
+**Category:** Brazilian jiu-jitsu · martial arts academy
+
+**Mission prompt:** Book an appropriate class, follow the academy's etiquette, and let training—not a pitch—earn your place on the mat. Learn whether the discipline and community suit you; build familiarity over time, and keep conversation and contact exchange mutual and low-pressure. No assumptions about members' professions or access.
+
+**REWARD / PAYOUT:** +1 MAT-ROOM ALLY // DISCIPLINE & COMMUNITY INTEL
+
+## ST JAMES'S: THE HUMIDOR CODE
+**Character tag:** STRAND // OLD-WORLD CONVERSATION SCOUT
+**Location:** James J. Fox, 19 St James's St, London SW1A 1ES
+**Coordinates:** 51.5063889, -0.1388889
+**Category:** Historic cigar merchant · cigar sampling
+
+**Mission prompt:** Visit the historic shop as a customer, ask staff what sampling or lounge options are currently available, and learn the house's etiquette before settling in. Make conversation only where welcome; treat privacy as a courtesy, not a promise of deal access or off-record intelligence.
+
+**REWARD / PAYOUT:** +1 ST JAMES'S INTRODUCTION // HOSPITALITY & HERITAGE INTEL
+
+## ALL STARS: THE WEST LONDON ROUNDS
+**Character tag:** STRAND // GRIT & CONSISTENCY SCOUT
+**Location:** All Stars Boxing Gym, 576 Harrow Rd, London W10 4NJ
+**Coordinates:** 51.5263851, -0.2056201
+**Category:** Boxing gym · coached training
+
+**Mission prompt:** Check the current class schedule and join through the gym's normal sign-up route. Put in the work, respect the coaches and training partners, and let repeated attendance create genuine familiarity. Keep the focus on fitness and craft; never use the gym floor to prospect or interrupt training.
+
+**REWARD / PAYOUT:** +1 TRAINING-CAMP CONTACT // BOXING-CULTURE INTEL
+
+## HAY HILL: THE MAYFAIR WORKING DAY
+**Character tag:** STRAND // CROSS-SECTOR CONNECTOR
+**Location:** 12 Hay Hill, London W1J 8NR
+**Coordinates:** 51.5092118, -0.1438323
+**Category:** Private business members' club · coworking · events
+
+**Mission prompt:** Treat this as a membership-led business community, not a public networking shortcut. Review the club's membership route and public events, then request an introduction or attend only when eligible. Bring a clear reason to connect across sectors, listen first, and respect the confidentiality and boundaries of members.
+
+**REWARD / PAYOUT:** +1 CROSS-SECTOR CONTACT // MAYFAIR BUSINESS-COMMUNITY INTEL
+
+---
+
+The four added listings and addresses were checked against Google Maps results on December 14, 2026: Roger Gracie Brazilian Jiu Jitsu Academy HQ is listed as a martial arts school in Hammersmith; James J. Fox as a cigar shop on St James's Street; All Stars Boxing Gym as a boxing gym on Harrow Road; and 12 Hay Hill as a club, coworking space, and business venue. The user's characterization of member demographics or deal activity is not independently verified here and is intentionally not stated as fact. Verify access, current services, and membership/event requirements before visiting. Mission rewards are fictional flavor only.
