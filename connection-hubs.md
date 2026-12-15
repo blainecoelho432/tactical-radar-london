@@ -133,3 +133,17 @@ The five added business listings, categories, and map coordinates were checked a
 ---
 
 The four added listings and addresses were checked against Google Maps results on December 14, 2026: Roger Gracie Brazilian Jiu Jitsu Academy HQ is listed as a martial arts school in Hammersmith; James J. Fox as a cigar shop on St James's Street; All Stars Boxing Gym as a boxing gym on Harrow Road; and 12 Hay Hill as a club, coworking space, and business venue. The user's characterization of member demographics or deal activity is not independently verified here and is intentionally not stated as fact. Verify access, current services, and membership/event requirements before visiting. Mission rewards are fictional flavor only.
+
+## HYBRID FMA: THE ESKRIMA FIELD TEST
+**Character tag:** STRAND // COMBAT ARTS SCOUT
+**Location:** Hybrid FMA HQ, Unit 1, Gateway Trading Estate, Hythe Road, London NW10 6RJ (first floor; stairs only)
+**Coordinates:** 51.5279244, -0.2422729 (map geocoder returned Hythe Road street-centre coordinates)
+**Category:** Filipino martial arts · Eskrima/Kali · knife-defence training · screen combat
+
+**Mission prompt:** Book through Hybrid FMA's official contact or trial-class route and train under the instructors' safety rules. Explore Eskrima/Kali fundamentals, controlled knife-defence concepts, and screen-combat craft as supervised training—not as a confrontation playbook. Respect training partners, keep techniques in class, and ask about accessibility before visiting: the HQ is upstairs with stair-only access.
+
+**REWARD / PAYOUT:** +1 COMBAT-ARTS CONTACT // ESKRIMA & SCREEN-FIGHT CRAFT
+
+---
+
+Hybrid FMA's official contact page confirms the HQ address, first-floor access, and stairs-only access. Address and address pin checked December 15, 2026; the geocoder coordinate represents the Hythe Road street centre, not a verified building entrance. Confirm the exact unit entrance and current access/class details with Hybrid FMA before travelling. Mission rewards are fictional flavor only.
